@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "660ed015f6c03c87",
+        "id": "8246af4cd50e60a8",
         "type": "tabs",
         "children": [
           {
-            "id": "dc9a720902ba27e6",
+            "id": "e4b8ebec2d025925",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Computer Organization and Architecture/Introduction/Untitled.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "New tab"
             }
           }
         ]
@@ -34,19 +30,6 @@
         "id": "1ac748decb141b0b",
         "type": "tabs",
         "children": [
-          {
-            "id": "03640a94bf433137",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
-            }
-          },
           {
             "id": "1deae591d245c7e5",
             "type": "leaf",
@@ -73,8 +56,22 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "cd51e2b58a2bf855",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -94,7 +91,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Computer Organization and Architecture/Introduction/Untitled.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +100,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Untitled"
+              "title": "Backlinks"
             }
           },
           {
@@ -113,12 +109,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Computer Organization and Architecture/Introduction/Untitled.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Untitled"
+              "title": "Outgoing links"
             }
           },
           {
@@ -156,13 +151,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Computer Organization and Architecture/Introduction/Untitled.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Untitled"
+              "title": "Outline"
             }
           }
         ]
@@ -183,22 +177,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "dc9a720902ba27e6",
+  "active": "cd51e2b58a2bf855",
   "lastOpenFiles": [
-    "Introduction.md",
-    "Computer Organization and Architecture/Introduction/Untitled.md",
-    "Computer Organization and Architecture/Introduction",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Untitled.base",
     "Computer Networking Top Down/Introduction/1 The Internet - Nuts and Bots.md",
-    "Computer Organization and Architecture",
+    "2026-04-28.md",
+    "Computer Networking Top Down/Introduction/6 TCP protocol.md",
+    "Elements of Computing Systems/Introduction/Watch Youtube.md",
+    "Introduction.md",
+    "Elements of Computing Systems/Introduction",
+    "Elements of Computing Systems",
     "Computer Networking Top Down/Introduction/2 Internet as Service Description.md",
     "Computer Networking Top Down/Introduction/3 Protocol.md",
     "Computer Networking Top Down/Introduction/4 Layers.md",
     "Computer Networking Top Down/Introduction/5 IP Protocol.md",
-    "Computer Networking Top Down/Introduction/6 TCP protocol.md",
     "Computer Networking Top Down/Introduction/7 How Large Data Travels.md",
     "Computer Networking Top Down/Introduction",
-    "Untitled 1.canvas",
-    "Untitled.canvas",
     "Welcome.md",
     "Computer Networking Top Down"
   ]
